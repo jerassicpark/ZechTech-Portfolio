@@ -1,0 +1,17 @@
+:root{
+  --bg:#e0d8d5; 
+  --accent:#FFA94D; 
+  --ink:#fff;
+  --font-head:'Schibsted Grotesk',system-ui,sans-serif;
+  --font-body:'Instrument Sans',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',monospace;
+}
+
+body
+{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--font-body)
+}
+

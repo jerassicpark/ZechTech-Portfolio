@@ -15,6 +15,7 @@ It started as a static HTML prototype and is being rebuilt with React, Vite, and
 
 **What's inside**
 git s
+
 - Hero with an interactive thermostat dial and a frosted portrait
 - Project showcase with previews, a tech filter, and a page-flip case study book
 - Interactive tech stack grouped by backend, frontend, and workflow
