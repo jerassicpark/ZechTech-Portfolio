@@ -18,8 +18,6 @@ git
 - Hero with an interactive thermostat dial and a frosted portrait
 - Project showcase with previews, a tech filter, and a page-flip case study book
 - Interactive tech stack grouped by backend, frontend, and workflow
-- Contact form that opens a pre-filled email
-- Fully responsive, from phones to wide desktops
 
 ### Deploy
 
